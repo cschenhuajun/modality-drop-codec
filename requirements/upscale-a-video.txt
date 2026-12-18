@@ -1,0 +1,25 @@
+--extra-index-url https://download.pytorch.org/whl/cu118
+torch==2.0.1+cu118
+torchvision==0.15.2+cu118
+xformers==0.0.20
+accelerate==0.18.0
+av==12.3.0
+decord==0.6.0
+diffusers==0.16.0
+huggingface_hub==0.16.4
+einops>=0.6.1
+imageio==2.25.0
+numpy>=1.24.3,<1.25
+imageio-ffmpeg==0.4.8
+timm==0.4.12
+transformers==4.28.1
+sentencepiece==0.1.99
+rotary-embedding-torch==0.2.3
+setuptools<80
+tqdm
+pandas
+omegaconf
+opencv-python
+scipy
+pyfiglet
+gdown

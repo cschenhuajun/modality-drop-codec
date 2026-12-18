@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+third_party/
+pretrained/
+inputs/
+outputs/
+.venv*/
